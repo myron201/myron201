@@ -1,0 +1,21 @@
+# 美哥 Myron · 企业级 AI 落地交付
+
+不卖工具，不讲概念。进企业挖痛点，把一条工作流真正做通，按月陪跑维护。
+
+## 我在做什么
+
+- **中小企业 AI 落地交付**：询盘跟进、标书审核、客服与运营工作流，先算回本账，再动手
+- **公开构建**：案例、工具、复盘都放在这里，过程透明
+
+## 案例与工具
+
+- [bid-reader](https://github.com/myron201/bid-reader) — 招标文件解读 Skill。真实招标文件实测：80 条响应清单、41 条否决级、挑出文件自身 12 处矛盾
+- [china-platform-publishing-rules](https://github.com/myron201/china-platform-publishing-rules) — 小红书/微头条/公众号/视频号发布前规则自检
+- [enterprise-ai-checklist](https://github.com/myron201/enterprise-ai-checklist) — 中小企业 AI 自检清单：10 个问题测你现在该不该上 AI
+- [meige-ai](https://github.com/myron201/meige-ai) — 企业级 AI 落地交付
+
+## 联系方式
+
+邮箱：myron618@gmail.com
+
+> 先别买工具。先算清：哪条工作流最耗人、AI 能省多少、几个月回本。算不清的，我劝你别上。
