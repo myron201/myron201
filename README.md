@@ -23,6 +23,7 @@
 - [export-deal-workflow](https://github.com/myron201/export-deal-workflow) — 外贸成交全流程：询盘分级→需求确认→报价→样品/PI→谈判→复盘，六阶段状态机+门槛脚本
 - [enterprise-ai-delivery-playbook](https://github.com/myron201/enterprise-ai-delivery-playbook) — 中小企业 AI 落地交付手册：诊断→算账→试点→陪跑，含回本账计算器
 - [bid-full-pipeline](https://github.com/myron201/bid-full-pipeline) — 标书全流程流水线：解读→响应清单→编制→废标自查→递交→述标
+- [wechat-article-formatter](https://github.com/myron201/wechat-article-formatter) — 明日排版：公众号排版工具，在线可用 https://myron201.github.io/wechat-article-formatter/
 - [meige-ai](https://github.com/myron201/meige-ai) — 企业级 AI 落地交付
 
 ## 联系方式
