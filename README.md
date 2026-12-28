@@ -12,6 +12,11 @@
 - [bid-reader](https://github.com/myron201/bid-reader) — 招标文件解读 Skill。真实招标文件实测：80 条响应清单、41 条否决级、挑出文件自身 12 处矛盾
 - [china-platform-publishing-rules](https://github.com/myron201/china-platform-publishing-rules) — 小红书/微头条/公众号/视频号发布前规则自检
 - [enterprise-ai-checklist](https://github.com/myron201/enterprise-ai-checklist) — 中小企业 AI 自检清单：10 个问题测你现在该不该上 AI
+- [wechat-evidence-video](https://github.com/myron201/wechat-evidence-video) — 视频号证据口播生产线：信源核查、口播稿、配音成片一条龙
+- [bid-risk-checklist](https://github.com/myron201/bid-risk-checklist) — 标书废标风险自查清单
+- [export-inquiry-followup](https://github.com/myron201/export-inquiry-followup) — 外贸询盘推进节点表与需求确认模板
+- [wechat-article-workflow](https://github.com/myron201/wechat-article-workflow) — 公众号文章生产工作流
+- [free-service-signup](https://github.com/myron201/free-service-signup) — 免费服务占号验证：先核额度与验证门槛，再动手
 - [meige-ai](https://github.com/myron201/meige-ai) — 企业级 AI 落地交付
 
 ## 联系方式
