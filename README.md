@@ -17,6 +17,9 @@
 - [export-inquiry-followup](https://github.com/myron201/export-inquiry-followup) — 外贸询盘推进节点表与需求确认模板
 - [wechat-article-workflow](https://github.com/myron201/wechat-article-workflow) — 公众号文章生产工作流
 - [free-service-signup](https://github.com/myron201/free-service-signup) — 免费服务占号验证：先核额度与验证门槛，再动手
+- [ppt-master](https://github.com/myron201/ppt-master) — 二创 hugohe3/ppt-master（MIT）：地产文旅/可研/述标三套中文汇报模板与大纲检查器
+- [wenyan-mcp](https://github.com/myron201/wenyan-mcp) — 二创文颜（Apache-2.0）：公众号排版进草稿箱 + 发布前自检层
+- [tender-doc-markdown](https://github.com/myron201/tender-doc-markdown) — MarkItDown（MIT）底座的招标文件解析与六类条款初筛
 - [meige-ai](https://github.com/myron201/meige-ai) — 企业级 AI 落地交付
 
 ## 联系方式
